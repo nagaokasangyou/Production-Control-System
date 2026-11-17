@@ -1,0 +1,7 @@
+{
+    "version":  "19.94",
+    "released_at":  "2026-12-26T16:39:22+09:00",
+    "download_url":  "https://raw.githubusercontent.com/nagaokasangyou/Production-Control-System/main/updates/archive/v19.94/PMD_version_upgrade.zip",
+    "sha256":  "9FE18590400F51E88E87C53D71F4E579DF76EC597C01FE1F31E23E7711320DB6",
+    "notes":  "Version 19.94 archived differential update (excludes main body runtime/launcher)."
+}
