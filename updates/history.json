@@ -1,0 +1,53 @@
+{
+    "current_version":  "19.59",
+    "is_rollback":  false,
+    "rolled_back_from":  null,
+    "updated_at":  "2026-12-18T17:10:19+09:00",
+    "max_previous_generations":  3,
+    "available_versions":  [
+                               {
+                                   "version":  "19.59",
+                                   "is_active":  true,
+                                   "released_at":  "2026-12-18T17:10:19+09:00",
+                                   "zip_sha256":  "84CE0B9CA7373B6CB8029C26885F4A3FCD92602A66291146E11C8AA85EB3C765",
+                                   "zip_size":  35092253,
+                                   "desktopJarFileName":  "production-control-desktop-0.1.0-SNAPSHOT.jar",
+                                   "desktopJarSize":  8429049,
+                                   "desktopJarSha256":  "98AB76EDFC6FE5353F5553351E3DE56B64B1A385DFFCC000634911FC8959F87D",
+                                   "archive_rel_path":  "updates/archive/v19.59"
+                               },
+                               {
+                                   "version":  "19.56",
+                                   "is_active":  false,
+                                   "released_at":  "2026-12-18T16:18:41+09:00",
+                                   "zip_sha256":  "C71C82CCEE7C425FBA947D7FCC03F086C74EA1B189BE4048EB007CB3071DAD0D",
+                                   "zip_size":  35078521,
+                                   "desktopJarFileName":  "production-control-desktop-0.1.0-SNAPSHOT.jar",
+                                   "desktopJarSize":  8414849,
+                                   "desktopJarSha256":  "01B7EBB870F87BE64BCA82BA45D8BD33F3050BCAC5FC6C5FEE0802397D889DFB",
+                                   "archive_rel_path":  "updates/archive/v19.56"
+                               },
+                               {
+                                   "version":  "19.47",
+                                   "is_active":  false,
+                                   "released_at":  "2026-12-18T08:41:14+09:00",
+                                   "zip_sha256":  "26398137BB11C8B568B0E90E31286261AC0C8B62DFE166E2DA0CDF6F2324E400",
+                                   "zip_size":  34424203,
+                                   "desktopJarFileName":  "production-control-desktop-0.1.0-SNAPSHOT.jar",
+                                   "desktopJarSize":  7749504,
+                                   "desktopJarSha256":  "91FE693706A11D00290BD64D09F4D7FC83E95153BE0B1309CB4E009B7C2A0B02",
+                                   "archive_rel_path":  "updates/archive/v19.47"
+                               },
+                               {
+                                   "version":  "19.44",
+                                   "is_active":  false,
+                                   "released_at":  "2026-12-17T20:21:49+09:00",
+                                   "zip_sha256":  "80BFF25A34FAA9D7294A53FD93EE8DA8C70A5ABAECA1D96D1FE21BB300A7165F",
+                                   "zip_size":  34358055,
+                                   "desktopJarFileName":  "production-control-desktop-0.1.0-SNAPSHOT.jar",
+                                   "desktopJarSize":  7722030,
+                                   "desktopJarSha256":  "94849B08141B2D13E274C58AACC823F6D6D60BF8FACAC70B88F379688F4493F9",
+                                   "archive_rel_path":  "updates/archive/v19.44"
+                               }
+                           ]
+}

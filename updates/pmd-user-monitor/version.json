@@ -1,0 +1,8 @@
+{
+    "version":  "1.05",
+    "released_at":  "2026-12-18T17:10:21+09:00",
+    "download_url":  "https://raw.githubusercontent.com/nagaokasangyou/Production-Control-System/main/updates/pmd-user-monitor/PmdUserMonitor_upgrade.zip",
+    "sha256":  "2F49E0748C467827C8383B1B81897CFD0F24ED17899B88C331D6A28BA5E3A271",
+    "size":  91396,
+    "notes":  "PmdUserMonitor v1.05 differential update (pure Python modules + icon; excludes runtime/EXE)."
+}
